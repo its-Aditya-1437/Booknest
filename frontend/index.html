@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booknest | Discover Your Next Great Book</title>
+
+    <link rel="stylesheet" href="/frontend/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">▥</span>
+            <span>Booknest</span>
+        </a>
+
+        <nav class="main-nav">
+
+            <a href="#home" class="active">Home</a>
+            <a href="#books">Books</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+
+        </nav>
+
+        <div class="nav-actions">
+
+            <button
+                class="nav-login"
+                onclick="openLogin()"
+            >
+                Login
+            </button>
+
+            <button
+                class="nav-register"
+                onclick="openRegister()"
+            >
+                Register
+            </button>
+
+            <button
+                class="mobile-menu"
+                onclick="toggleMenu()"
+            >
+                ☰
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<main>
+
+<section id="home" class="hero">
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                <span>✦</span>
+                YOUR DIGITAL LIBRARY
+            </div>
+
+            <h1>
+                Discover your
+                <span>next great book.</span>
+            </h1>
+
+            <p class="hero-description">
+                Explore thousands of books, discover new authors,
+                manage your reading list and keep your library
+                organized in one beautiful place.
+            </p>
+
+
+            <div class="search-wrapper">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="Search books, authors or ISBN..."
+                    autocomplete="off"
+                >
+
+                <button onclick="searchBooks()">
+                    Search
+                </button>
+
+            </div>
+
+            <p id="searchMessage" class="search-message"></p>
+
+
+            <div class="hero-links">
+
+                <a href="#books">
+                    Explore books →
+                </a>
+
+                <a href="#categories">
+                    Browse categories →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- HERO BOOK VISUAL -->
+
+        <div class="hero-visual">
+
+            <div class="floating-card card-one">
+
+                <div class="mini-book-cover purple">
+                    <span>THE</span>
+                    <strong>IDEAS</strong>
+                    <span>BOOK</span>
+                </div>
+
+                <div>
+                    <strong>The Ideas Book</strong>
+                    <small>Creative Thinking</small>
+                </div>
+
+            </div>
+
+
+            <div class="main-book">
+
+                <div class="book-cover">
+
+                    <span class="cover-small">
+                        A JOURNEY THROUGH
+                    </span>
+
+                    <h3>
+                        THE
+                        <br>
+                        UNKNOWN
+                    </h3>
+
+                    <div class="cover-line"></div>
+
+                    <span class="cover-author">
+                        BOOKNEST EDITION
+                    </span>
+
+                </div>
+
+                <div class="book-shadow"></div>
+
+            </div>
+
+
+            <div class="floating-card card-two">
+
+                <div class="rating-circle">
+                    ★
+                </div>
+
+                <div>
+                    <strong>4.9 / 5</strong>
+                    <small>Reader rating</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= STATS ================= -->
+
+<section class="stats-section">
+
+    <div class="stats-container">
+
+        <div class="stat">
+            <strong>10K+</strong>
+            <span>Books available</span>
+        </div>
+
+        <div class="stat">
+            <strong>2.5K+</strong>
+            <span>Active readers</span>
+        </div>
+
+        <div class="stat">
+            <strong>500+</strong>
+            <span>Authors</span>
+        </div>
+
+        <div class="stat">
+            <strong>25+</strong>
+            <span>Categories</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BOOKS ================= -->
+
+<section id="books" class="books-section">
+
+    <div class="section-container">
+
+        <div class="section-header">
+
+            <div>
+
+                <span class="section-label">
+                    EXPLORE COLLECTION
+                </span>
+
+                <h2>
+                    Library catalogue
+                </h2>
+
+                <p>
+                    <span id="catalogueSummary">Loading catalogue…</span>
+                    <span data-live-badge class="live-badge">○ Connecting…</span>
+                </p>
+
+            </div>
+
+            <a href="#books" class="view-all">
+                View all books →
+            </a>
+
+        </div>
+
+
+        <div
+            id="bookGrid"
+            class="book-grid"
+        >
+
+            <!-- Books will be loaded here -->
+
+            <div class="book-loading">
+
+                <div class="loader"></div>
+
+                <p>Loading books...</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section id="categories" class="categories-section">
+
+    <div class="section-container">
+
+        <div class="section-header">
+
+            <div>
+
+                <span class="section-label">
+                    FIND YOUR INTEREST
+                </span>
+
+                <h2>
+                    Browse categories
+                </h2>
+
+            </div>
+
+            <p class="section-description">
+                From timeless classics to modern technology,
+                find something you'll love.
+            </p>
+
+        </div>
+
+
+        <div class="category-grid">
+
+            <button
+                class="category-card category-fiction"
+                onclick="filterCategory('Fiction')"
+            >
+                <span class="category-icon">📖</span>
+
+                <span class="category-name">
+                    Fiction
+                </span>
+
+                <span class="category-arrow">
+                    →
+                </span>
+            </button>
+
+
+            <button
+                class="category-card category-science"
+                onclick="filterCategory('Science')"
+            >
+                <span class="category-icon">🔬</span>
+
+                <span class="category-name">
+                    Science
+                </span>
+
+                <span class="category-arrow">
+                    →
+                </span>
+            </button>
+
+
+            <button
+                class="category-card category-tech"
+                onclick="filterCategory('Technology')"
+            >
+                <span class="category-icon">💻</span>
+
+                <span class="category-name">
+                    Technology
+                </span>
+
+                <span class="category-arrow">
+                    →
+                </span>
+            </button>
+
+
+            <button
+                class="category-card category-history"
+                onclick="filterCategory('History')"
+            >
+                <span class="category-icon">🏛️</span>
+
+                <span class="category-name">
+                    History
+                </span>
+
+                <span class="category-arrow">
+                    →
+                </span>
+            </button>
+
+
+            <button
+                class="category-card category-art"
+                onclick="filterCategory('Arts')"
+            >
+                <span class="category-icon">🎨</span>
+
+                <span class="category-name">
+                    Arts & Design
+                </span>
+
+                <span class="category-arrow">
+                    →
+                </span>
+            </button>
+
+
+            <button
+                class="category-card category-literature"
+                onclick="filterCategory('Literature')"
+            >
+                <span class="category-icon">📚</span>
+
+                <span class="category-name">
+                    Literature
+                </span>
+
+                <span class="category-arrow">
+                    →
+                </span>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features-section">
+
+    <div class="section-container">
+
+        <div class="features-heading">
+
+            <span class="section-label">
+                WHY BOOKNEST
+            </span>
+
+            <h2>
+                Everything you need
+                <br>
+                for your reading journey.
+            </h2>
+
+        </div>
+
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    🔎
+                </div>
+
+                <h3>
+                    Find anything
+                </h3>
+
+                <p>
+                    Search books by title, author,
+                    category or ISBN in seconds.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    ❤️
+                </div>
+
+                <h3>
+                    Save favourites
+                </h3>
+
+                <p>
+                    Add books to your wishlist
+                    and keep track of everything
+                    you want to read.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    📚
+                </div>
+
+                <h3>
+                    Manage your books
+                </h3>
+
+                <p>
+                    View borrowed books,
+                    due dates and your complete
+                    reading history.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    🔐
+                </div>
+
+                <h3>
+                    Secure account
+                </h3>
+
+                <p>
+                    Your account and password
+                    are securely protected.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about-section">
+
+    <div class="about-container">
+
+        <div class="about-content">
+
+            <span class="section-label">
+                ABOUT BOOKNEST
+            </span>
+
+            <h2>
+                A smarter way
+                <span>to manage your library.</span>
+            </h2>
+
+            <p>
+                Booknest brings your entire reading experience
+                together. Discover books, manage borrowing,
+                create wishlists and keep your reading life
+                organized from one simple platform.
+            </p>
+
+            <a href="#books" class="primary-button">
+                Start exploring →
+            </a>
+
+        </div>
+
+
+        <div class="about-visual">
+
+            <div class="about-circle circle-one"></div>
+            <div class="about-circle circle-two"></div>
+
+            <div class="about-book-stack">
+
+                <div class="stack-book stack-one">
+                    BOOKNEST
+                </div>
+
+                <div class="stack-book stack-two">
+                    STORIES
+                </div>
+
+                <div class="stack-book stack-three">
+                    KNOWLEDGE
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta-section">
+
+    <div class="cta-container">
+
+        <div>
+
+            <span class="section-label light">
+                READY TO START?
+            </span>
+
+            <h2>
+                Your next favourite book
+                is waiting.
+            </h2>
+
+            <p>
+                Join Booknest and start exploring today.
+            </p>
+
+        </div>
+
+        <button
+            class="cta-button"
+            onclick="openRegister()"
+        >
+            Create free account →
+        </button>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <div class="logo footer-logo">
+                <span class="logo-icon">▥</span>
+                <span>Booknest</span>
+            </div>
+
+            <p>
+                Your digital library for discovering,
+                managing and enjoying great books.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <div>
+
+                <h4>Explore</h4>
+
+                <a href="#home">Home</a>
+                <a href="#books">Books</a>
+                <a href="#categories">Categories</a>
+
+            </div>
+
+
+            <div>
+
+                <h4>Account</h4>
+
+                <a href="#" onclick="openLogin()">
+                    Login
+                </a>
+
+                <a href="#" onclick="openRegister()">
+                    Register
+                </a>
+
+                <a href="#" onclick="openDashboard()">
+                    Dashboard
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h4>Booknest</h4>
+
+                <a href="#about">About us</a>
+                <a href="#books">Collection</a>
+                <a href="#categories">Categories</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <span>
+            © 2026 Booknest. All rights reserved.
+        </span>
+
+        <span>
+            Library Management System
+        </span>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= LOGIN MODAL ================= -->
+
+<div
+    id="loginModal"
+    class="modal"
+>
+
+    <div class="modal-overlay" onclick="closeModal('loginModal')"></div>
+
+    <div class="modal-box">
+
+        <button
+            class="modal-close"
+            onclick="closeModal('loginModal')"
+        >
+            ×
+        </button>
+
+        <div class="modal-logo">
+            📚
+        </div>
+
+        <h2>
+            Welcome back
+        </h2>
+
+        <p class="modal-subtitle">
+            Sign in to continue to Booknest.
+        </p>
+
+
+        <form id="loginForm">
+
+            <label>
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="you@example.com"
+                required
+            >
+
+
+            <label>
+                Password
+            </label>
+
+            <input
+                
+              type="password"
+              id="loginPassword"
+              placeholder="Enter your password"
+              required
+>
+            >
+
+
+            <button
+                type="submit"
+                class="modal-submit"
+            >
+                Login
+            </button>
+
+        </form>
+
+
+        <p
+            id="loginMessage"
+            class="form-message"
+        ></p>
+
+
+        <p class="modal-switch">
+
+            Don't have an account?
+
+            <button
+                type="button"
+                onclick="switchToRegister()"
+            >
+                Register
+            </button>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- ================= REGISTER MODAL ================= -->
+
+<div
+    id="registerModal"
+    class="modal"
+>
+
+    <div class="modal-overlay" onclick="closeModal('registerModal')"></div>
+
+    <div class="modal-box">
+
+        <button
+            class="modal-close"
+            onclick="closeModal('registerModal')"
+        >
+            ×
+        </button>
+
+        <div class="modal-logo">
+            📚
+        </div>
+
+        <h2>
+            Create your account
+        </h2>
+
+        <p class="modal-subtitle">
+            Join Booknest and start exploring.
+        </p>
+
+
+        <form id="registerForm">
+
+            <label>
+                Full name
+            </label>
+
+            <input
+                type="text"
+                id="registerName"
+                placeholder="Your full name"
+                required
+            >
+
+
+            <label>
+                Email
+            </label>
+
+            <input
+                type="email"
+                id="registerEmail"
+                placeholder="you@example.com"
+                required
+            >
+
+
+            <label>
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="registerPassword"
+                placeholder="Minimum 6 characters"
+                required
+            >
+
+
+            <label>
+                Confirm password
+            </label>
+
+            <input
+                type="password"
+                id="registerConfirmPassword"
+                placeholder="Repeat password"
+                required
+            >
+
+
+            <button
+                type="submit"
+                class="modal-submit"
+            >
+                Create account
+            </button>
+
+        </form>
+
+
+        <p
+            id="registerMessage"
+            class="form-message"
+        ></p>
+
+
+        <p class="modal-switch">
+
+            Already have an account?
+
+            <button
+                type="button"
+                onclick="switchToLogin()"
+            >
+                Login
+            </button>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* ===============================
+   NAVIGATION
+================================ */
+
+function toggleMenu() {
+
+    document
+        .querySelector(".main-nav")
+        .classList.toggle("show");
+
+}
+
+
+/* ===============================
+   MODALS
+================================ */
+
+function openLogin() {
+
+    closeModal("registerModal");
+
+    document
+        .getElementById("loginModal")
+        .classList.add("show");
+
+}
+
+
+function openRegister() {
+
+    closeModal("loginModal");
+
+    document
+        .getElementById("registerModal")
+        .classList.add("show");
+
+}
+
+
+function closeModal(id) {
+
+    const modal = document.getElementById(id);
+
+    if (modal) {
+        modal.classList.remove("show");
+    }
+
+}
+
+
+function switchToRegister() {
+
+    closeModal("loginModal");
+
+    openRegister();
+
+}
+
+
+function switchToLogin() {
+
+    closeModal("registerModal");
+
+    openLogin();
+
+}
+
+
+/* ===============================
+   DASHBOARD
+================================ */
+
+function openDashboard() {
+
+    const token = localStorage.getItem("token");
+
+    if (!token) {
+
+        openLogin();
+
+        return;
+
+    }
+
+    window.location.href = "/frontend/dashboard.html";
+
+}
+
+
+/* ===============================
+   LOGIN
+================================ */
+
+const loginForm = document.getElementById("loginForm");
+
+if (loginForm) {
+
+    loginForm.addEventListener("submit", async function(event) {
+
+        event.preventDefault();
+
+        const email =
+            document.getElementById("loginEmail").value.trim();
+
+        const password =
+            document.getElementById("loginPassword").value;
+
+
+        const message =
+            document.getElementById("loginMessage");
+
+
+        message.textContent = "Signing in...";
+        message.className = "form-message";
+
+
+        try {
+
+            const response = await fetch(
+                "/api/auth/login",
+                {
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+
+                    body: JSON.stringify({
+                        email,
+                        password
+                    })
+                }
+            );
+
+
+            const result = await response.json();
+
+
+            if (!response.ok) {
+
+                throw new Error(
+                    result.message || "Login failed"
+                );
+
+            }
+
+
+            const authData = result.data || result;
+
+            if (authData.token) {
+                localStorage.setItem("token", authData.token);
+                localStorage.setItem("libra_token", authData.token);
+            }
+
+            if (authData.user) {
+                localStorage.setItem("user", JSON.stringify(authData.user));
+            }
+
+
+            message.textContent =
+                "Login successful!";
+
+            message.className =
+                "form-message success";
+
+
+            setTimeout(function() {
+
+                closeModal("loginModal");
+
+                window.location.reload();
+
+            }, 700);
+
+
+        } catch (error) {
+
+            message.textContent =
+                error.message;
+
+            message.className =
+                "form-message error";
+
+        }
+
+    });
+
+}
+
+
+/* ===============================
+   REGISTER
+================================ */
+
+const registerForm =
+    document.getElementById("registerForm");
+
+
+if (registerForm) {
+
+    registerForm.addEventListener(
+        "submit",
+        async function(event) {
+
+            event.preventDefault();
+
+
+            const name =
+                document.getElementById(
+                    "registerName"
+                ).value.trim();
+
+
+            const email =
+                document.getElementById(
+                    "registerEmail"
+                ).value.trim();
+
+
+            const password =
+                document.getElementById(
+                    "registerPassword"
+                ).value;
+
+
+            const confirmPassword =
+                document.getElementById(
+                    "registerConfirmPassword"
+                ).value;
+
+
+            const message =
+                document.getElementById(
+                    "registerMessage"
+                );
+
+
+            if (password !== confirmPassword) {
+
+                message.textContent =
+                    "Passwords do not match.";
+
+                message.className =
+                    "form-message error";
+
+                return;
+
+            }
+
+
+            message.textContent =
+                "Creating account...";
+
+            message.className =
+                "form-message";
+
+
+            try {
+
+                const response = await fetch(
+                    "/api/auth/register",
+                    {
+                        method: "POST",
+
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+
+                        body: JSON.stringify({
+                            name,
+                            email,
+                            password,
+                            confirmPassword
+                        })
+                    }
+                );
+
+
+                const result =
+                    await response.json();
+
+
+                if (!response.ok) {
+
+                    throw new Error(
+                        result.message ||
+                        "Registration failed"
+                    );
+
+                }
+
+
+                message.textContent =
+                    "Account created successfully!";
+
+                message.className =
+                    "form-message success";
+
+
+                setTimeout(function() {
+
+                    closeModal("registerModal");
+
+                    openLogin();
+
+                }, 900);
+
+
+            } catch (error) {
+
+                message.textContent =
+                    error.message;
+
+                message.className =
+                    "form-message error";
+
+            }
+
+        }
+    );
+
+}
+
+
+/* ===============================
+   SEARCH
+================================ */
+
+async function searchBooks() {
+
+    const input =
+        document.getElementById(
+            "searchInput"
+        );
+
+    const message =
+        document.getElementById(
+            "searchMessage"
+        );
+
+
+    const query =
+        input.value.trim();
+
+
+    if (!query) {
+
+        message.textContent =
+            "Please enter a book, author or ISBN.";
+
+        return;
+
+    }
+
+
+    document
+        .getElementById("books")
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+
+
+    message.textContent =
+        `Searching for "${query}"...`;
+
+
+    try {
+
+        await loadBooks(query);
+
+        message.textContent = "";
+
+    } catch (error) {
+
+        message.textContent =
+            "Unable to search books.";
+
+    }
+
+}
+
+
+/* ===============================
+   LOAD BOOKS
+================================ */
+
+const PAGE_SIZE = 12;
+function showMoreBooks() {
+    window.__shown = (window.__shown || PAGE_SIZE) + PAGE_SIZE;
+    loadBooks(window.__currentSearch || "");
+}
+
+async function loadBooks(search = "") {
+    if (search !== window.__currentSearch) window.__shown = PAGE_SIZE; // new search -> back to first page
+    window.__currentSearch = search;
+
+    const grid =
+        document.getElementById("bookGrid");
+
+
+    try {
+
+        let url = "/api/books";
+
+
+        if (search) {
+
+            url +=
+                "?search=" +
+                encodeURIComponent(search);
+
+        }
+
+
+        const response =
+            await fetch(url);
+
+
+        if (!response.ok) {
+
+            throw new Error(
+                "Unable to load books"
+            );
+
+        }
+
+
+        const result =
+            await response.json();
+
+
+        const books =
+            Array.isArray(result)
+                ? result
+                : (
+                    result.data ||
+                    result.books ||
+                    []
+                );
+        window.__booknestBooks = books;
+
+
+        if (!books.length) {
+
+            grid.innerHTML = `
+                <div class="empty-books">
+                    <div>📚</div>
+                    <h3>No books found</h3>
+                    <p>
+                        Try another search or browse
+                        our categories.
+                    </p>
+                </div>
+            `;
+
+            return;
+
+        }
+
+
+        window.__shown = window.__shown || PAGE_SIZE;
+        const visible = books.slice(0, window.__shown);
+        const available = books.reduce((n, b) => n + (Number(b.availableCopies) > 0 ? 1 : 0), 0);
+        const summary = document.getElementById("catalogueSummary");
+        if (summary) summary.textContent = `${books.length} title${books.length === 1 ? "" : "s"} · ${available} available now.`;
+
+        grid.innerHTML =
+            visible.map(createBookCard).join("") +
+            (books.length > visible.length
+                ? `<div class="load-more-wrap"><button class="load-more" onclick="showMoreBooks()">Show more books (${books.length - visible.length} remaining)</button></div>`
+                : "");
+
+
+    } catch (error) {
+
+        grid.innerHTML = `
+            <div class="empty-books">
+                <div>⚠️</div>
+                <h3>Catalogue is temporarily unavailable</h3>
+                <p>Check that the server and MongoDB are running, then refresh this page.</p>
+            </div>
+        `;
+
+    }
+
+}
+
+
+/* ===============================
+   BOOK CARD
+================================ */
+
+function createBookCard(book) {
+
+    const title =
+        escapeHtml(
+            book.title ||
+            book.name ||
+            "Untitled Book"
+        );
+
+
+    const authorValue = book.author && typeof book.author === "object"
+        ? book.author.name
+        : (book.authorName || book.author);
+    const author = escapeHtml(authorValue || "Unknown Author");
+
+
+    const image =
+        book.coverImage ||
+        book.image ||
+        book.thumbnail ||
+        "";
+
+
+    const categoryValue = book.category && typeof book.category === "object"
+        ? book.category.name
+        : book.category;
+    const category = escapeHtml(categoryValue || "BOOK");
+
+
+    return `
+
+        <article class="book-card">
+
+            <div class="book-image">
+
+                ${
+                    image
+                    ?
+                    `<img
+                        src="${escapeHtml(image)}"
+                        alt="${title}"
+                        loading="lazy"
+                        onerror="this.outerHTML='<div class=&quot;generated-cover&quot;><span>${category}</span><strong>${title}</strong></div>'"
+                    >`
+                    :
+                    `
+                    <div class="generated-cover">
+                        <span>${category}</span>
+                        <strong>${title}</strong>
+                    </div>
+                    `
+                }
+
+                <button
+                    class="wishlist-button"
+                    onclick="addWishlist('${escapeAttribute(book._id || book.id || "")}')"
+                    title="Add to wishlist"
+                >
+                    ♡
+                </button>
+
+            </div>
+
+
+            <div class="book-info">
+
+                <span class="book-category">
+                    ${category}
+                </span>
+
+                <h3>
+                    ${title}
+                </h3>
+
+                <p>
+                    ${author}
+                </p>
+
+
+                <div class="book-bottom">
+
+                    <span class="book-stock ${Number(book.availableCopies) > 0 ? "in" : "out"}">
+                        ${Number(book.availableCopies) > 0
+                            ? `${book.availableCopies} of ${book.totalCopies} available`
+                            : "All copies borrowed"}
+                    </span>
+
+                    <button
+                        class="book-view"
+                        ${Number(book.availableCopies) > 0 ? "" : "disabled"}
+                        onclick="viewBook('${escapeAttribute(book._id || book.id || "")}')"
+                    >
+                        ${Number(book.availableCopies) > 0 ? "Borrow →" : "Unavailable"}
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    `;
+
+}
+
+
+/* ===============================
+   DEMO BOOK
+================================ */
+
+function createDemoBook(
+    title,
+    author,
+    category
+) {
+
+    return `
+
+        <article class="book-card">
+
+            <div class="book-image">
+
+                <div class="generated-cover">
+
+                    <span>
+                        ${category}
+                    </span>
+
+                    <strong>
+                        ${title}
+                    </strong>
+
+                    <small>
+                        BOOKNEST
+                    </small>
+
+                </div>
+
+                <button
+                    class="wishlist-button"
+                    onclick="openLogin()"
+                >
+                    ♡
+                </button>
+
+            </div>
+
+
+            <div class="book-info">
+
+                <span class="book-category">
+                    ${category}
+                </span>
+
+                <h3>
+                    ${title}
+                </h3>
+
+                <p>
+                    ${author}
+                </p>
+
+
+                <div class="book-bottom">
+
+                    <span class="book-rating">
+                        ★ 4.8
+                    </span>
+
+                    <button
+                        class="book-view"
+                        onclick="openLogin()"
+                    >
+                        View →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    `;
+
+}
+
+
+/* ===============================
+   CATEGORY
+================================ */
+
+function filterCategory(category) {
+
+    document
+        .getElementById("searchInput")
+        .value = category;
+
+    searchBooks();
+
+}
+
+
+/* ===============================
+   BOOK VIEW
+================================ */
+
+function viewBook(id) {
+
+    if (!id) {
+
+        openLogin();
+
+        return;
+
+    }
+
+    if (!localStorage.getItem("token") && !localStorage.getItem("libra_token")) {
+        openLogin();
+        return;
+    }
+    const book = window.__booknestBooks?.find(item => String(item._id) === String(id));
+    const title = book?.title || "this book";
+    if (!confirm(`Borrow "${title}" for 14 days?`)) return;
+    fetch(`/api/borrowings/${encodeURIComponent(id)}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Authorization": `Bearer ${localStorage.getItem("token") || localStorage.getItem("libra_token")}` },
+        body: JSON.stringify({})
+    }).then(async response => {
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.message || "Unable to borrow this book");
+        alert("Book borrowed successfully. Check your dashboard for the due date.");
+        loadBooks(window.__currentSearch || "");
+    }).catch(error => alert(error.message));
+
+}
+
+
+/* ===============================
+   WISHLIST
+================================ */
+
+async function addWishlist(id) {
+
+    const token =
+        localStorage.getItem("token");
+
+
+    if (!token) {
+
+        openLogin();
+
+        return;
+
+    }
+
+
+    try {
+
+        const response =
+            await fetch(
+                `/api/users/wishlist/${id}`,
+                {
+                    method: "POST",
+
+                    headers: {
+                        "Authorization":
+                            `Bearer ${token}`,
+                        "Content-Type":
+                            "application/json"
+                    }
+                }
+            );
+
+
+        if (response.ok) {
+
+            alert(
+                "Book added to your wishlist ❤️"
+            );
+
+        } else {
+
+            alert(
+                "Unable to add this book."
+            );
+
+        }
+
+    } catch (error) {
+
+        alert(
+            "Unable to connect to server."
+        );
+
+    }
+
+}
+
+
+/* ===============================
+   ESCAPE HTML
+================================ */
+
+function escapeHtml(value) {
+
+    return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+
+}
+
+
+function escapeAttribute(value) {
+
+    return String(value)
+        .replace(/'/g, "\\'")
+        .replace(/"/g, "&quot;");
+
+}
+
+
+/* ===============================
+   INITIALIZE
+================================ */
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function() {
+
+        loadBooks();
+
+        const token =
+            localStorage.getItem("token");
+
+        const loginButton =
+            document.querySelector(".nav-login");
+
+        const registerButton =
+            document.querySelector(".nav-register");
+
+
+        if (token) {
+
+            if (loginButton) {
+
+                loginButton.textContent =
+                    "Dashboard";
+
+                loginButton.onclick =
+                    openDashboard;
+
+            }
+
+            if (registerButton) {
+
+                registerButton.textContent =
+                    "My Books";
+
+                registerButton.onclick =
+                    function() {
+
+                        openDashboard();
+
+                    };
+
+            }
+
+        }
+
+    }
+);
+
+
+/* ===============================
+   ENTER SEARCH
+================================ */
+
+document
+    .getElementById("searchInput")
+    .addEventListener(
+        "keydown",
+        function(event) {
+
+            if (event.key === "Enter") {
+
+                searchBooks();
+
+            }
+
+        }
+    );
+
+</script>
+<script>
+  // Live sync hook: when any device changes data, reload the catalogue here.
+  window.BOOKNEST_REFRESH = function () { loadBooks(window.__currentSearch || ""); };
+</script>
+<script src="/frontend/live.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+BOOKNEST — PROJECT HANDOFF
+
+This ZIP contains the integrated Library Management System.
+
+Technology:
+- Node.js and Express.js backend
+- MongoDB database with Mongoose models
+- JWT authentication and bcrypt password hashing
+- HTML, CSS and JavaScript frontend
+
+Modules:
+- Authentication and user profiles
+- Book, author and category catalogue
+- Search, borrow, return and borrowing history
+- Wishlist
+- Administrator catalogue management
+
+Run INSTALL_AND_RUN.bat once, configure .env, then run START_PROJECT.bat.
+Read README.md for local MongoDB and MongoDB Atlas setup.
+
+The frontend communicates with the Express REST API. It never connects directly to MongoDB.
+
+LIVE / MULTI-DEVICE UPDATE:
+- 189 real books in data/books.json (+ books.csv), auto-seeded on first start.
+- Live sync across devices via /api/events (frontend/live.js).
+- Admin 'Library overview' tab (/api/admin/*).
+- See MULTI_DEVICE_GUIDE.md.

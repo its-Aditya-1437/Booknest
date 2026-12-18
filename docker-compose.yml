@@ -1,0 +1,24 @@
+# One-command full stack: docker compose up --build
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    depends_on:
+      - mongo
+    environment:
+      NODE_ENV: production
+      PORT: 5000
+      MONGODB_URI: mongodb://mongo:27017/library_management
+      JWT_SECRET: ${JWT_SECRET:-change_me_to_a_long_random_secret_at_least_64_characters_long_1234567890}
+      ADMIN_NAME: Library Administrator
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@booknest.com}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-Admin@12345}
+volumes:
+  mongo_data:

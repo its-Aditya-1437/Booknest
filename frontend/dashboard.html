@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b4d"><title>My Library | Booknest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/frontend/dashboard.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">▥ <span>Booknest</span></a><div class="top-actions"><span data-live-badge class="live-badge">○ Connecting…</span><span id="userLabel">Loading...</span><button class="btn btn-light" id="logoutBtn">Log out</button></div></header>
+  <main class="shell">
+    <section class="welcome"><div><p class="eyebrow">YOUR READING SPACE</p><h1 id="welcomeTitle">Welcome back</h1><p>Manage your books, borrowing activity and saved titles.</p></div><a class="btn btn-primary" href="/">Explore catalogue ↗</a></section>
+    <section class="metrics" id="metrics"><article><span>Catalogue books</span><strong id="totalBooks">—</strong></article><article><span>Currently borrowed</span><strong id="borrowedCount">—</strong></article><article><span>Overdue</span><strong id="overdueCount">—</strong></article><article><span>Wishlist</span><strong id="wishlistCount">—</strong></article></section>
+    <nav class="tabs"><button class="tab active" data-tab="borrowings">My borrowings</button><button class="tab" data-tab="wishlist">Wishlist</button><button class="tab admin-only hidden" data-tab="manage">Manage catalogue</button><button class="tab admin-only hidden" data-tab="overview">Library overview</button><button class="tab" data-tab="profile">My profile</button></nav>
+    <section class="panel" id="borrowingsPanel"><div class="panel-head"><div><p class="eyebrow">READING ACTIVITY</p><h2>My borrowings</h2></div><button class="btn btn-light" id="refreshBtn">Refresh</button></div><div id="borrowingsList" class="list"><p class="muted">Loading your activity...</p></div></section>
+    <section class="panel hidden" id="wishlistPanel"><div class="panel-head"><div><p class="eyebrow">SAVED FOR LATER</p><h2>Your wishlist</h2></div></div><div id="wishlistList" class="book-grid"></div></section>
+    <section class="panel hidden" id="managePanel"><div class="panel-head"><div><p class="eyebrow">ADMINISTRATION</p><h2>Manage catalogue</h2><p class="muted">Only administrator accounts can add, edit or remove books.</p></div><button class="btn btn-primary" id="addBookBtn">＋ Add a book</button></div><div id="adminBooks" class="list"></div></section>
+    <section class="panel hidden" id="overviewPanel"><div class="panel-head"><div><p class="eyebrow">ADMINISTRATION</p><h2>Library overview</h2><p class="muted">Live numbers across all readers and devices.</p></div><select id="loanFilter"><option value="active">Active loans</option><option value="overdue">Overdue</option><option value="returned">Returned</option></select></div><div id="adminStats" class="metrics"></div><div id="adminLoans" class="list"></div></section>
+    <section class="panel hidden" id="profilePanel"><div class="panel-head"><div><p class="eyebrow">ACCOUNT SETTINGS</p><h2>My profile</h2></div></div><form id="profileForm" class="form-grid"><label>Full name<input id="profileName" required minlength="2"></label><label>Email address<input id="profileEmail" type="email" required></label><div class="full"><button class="btn btn-primary">Save profile</button></div></form><p id="profileMessage" class="message"></p></section>
+    <footer>Booknest Library Management System <span>•</span> Live multi-device sync · Node.js, Express & MongoDB</footer>
+  </main>
+  <dialog id="bookDialog"><form id="bookForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow">CATALOGUE</p><h2 id="dialogTitle">Add a book</h2></div><button type="button" class="close" id="closeDialog">×</button></div><input type="hidden" id="bookId"><label>Book title<input id="bookTitle" required></label><label>Author name<input id="authorName" required placeholder="e.g. Rabindranath Tagore"></label><label>Category<input id="categoryName" placeholder="e.g. Literature"></label><label>ISBN<input id="bookIsbn"></label><label>Published year<input id="publishedYear" type="number" min="0" max="2100"></label><label>Total copies<input id="totalCopies" type="number" min="0" value="1" required></label><label>Cover image URL<input id="coverImage" type="url" placeholder="https://..."></label><label>Description<textarea id="bookDescription" rows="3"></textarea></label><p id="bookMessage" class="message"></p><button class="btn btn-primary full">Save book</button></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div><script src="/frontend/dashboard.js" defer></script><script src="/frontend/live.js" defer></script>
+</body></html>

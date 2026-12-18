@@ -1,0 +1,27 @@
+SMRITI + ARJYA MODULE FIXES
+
+Smriti — Authentication and User Module
+- Registration validates name/email and matching passwords; password policy now matches the form/schema (minimum 6 characters, not exactly 6 digits).
+- Passwords remain bcrypt-hashed before storage.
+- Login returns a JWT and safe user details using the shared success/message/data response format.
+- Profile updates keep email uniqueness checks and require the current password before changing a password.
+- Protected profile, My Books, and wishlist endpoints use the shared auth middleware and existing models.
+
+Arjya — Books and Library Management
+- Kept author/category collection routes before the dynamic /:id route. Removed duplicate GET routes.
+- Book CRUD, author/category CRUD, search, availability, borrowing history, borrow, and return routes remain under the shared Express app.
+- Borrowing checks available stock and decrements it atomically; if creating the borrowing record fails, stock is restored.
+- Returning a record is limited to its owner and prevents returning the same active record twice.
+- Borrowing due dates in the past are rejected.
+- Prevents deleting books/authors/categories while linked active records or books would be left inconsistent.
+
+Integration fixes
+- Frontend login now reads the API's nested data.token/data.user response.
+- Frontend wishlist uses /api/users/wishlist/:bookId, matching the backend routes.
+- Book cards display populated author/category objects correctly.
+- Registration confirmation input ID is consistent across frontend scripts.
+
+Validation performed
+- JavaScript syntax checks passed for all backend and frontend .js files.
+- This package excludes node_modules; run npm.cmd install in the project root before starting.
+- A live MongoDB-backed end-to-end test was not run in this environment.

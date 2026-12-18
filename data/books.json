@@ -1,0 +1,1892 @@
+[
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "category": "Fiction",
+    "isbn": "9780061120084",
+    "publishedYear": 1960,
+    "totalCopies": 8,
+    "description": "A young girl in Depression-era Alabama watches her lawyer father defend a Black man falsely accused of a crime.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780061120084-M.jpg?default=false"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "Dystopian",
+    "isbn": "9780451524935",
+    "publishedYear": 1949,
+    "totalCopies": 7,
+    "description": "Winston Smith struggles against total surveillance and propaganda in the superstate of Oceania.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780451524935-M.jpg?default=false"
+  },
+  {
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "category": "Dystopian",
+    "isbn": "9780451526342",
+    "publishedYear": 1945,
+    "totalCopies": 8,
+    "description": "Farm animals overthrow their owner, only to watch their revolution turn into a new tyranny.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780451526342-M.jpg?default=false"
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "category": "Romance",
+    "isbn": "9780141439518",
+    "publishedYear": 1813,
+    "totalCopies": 7,
+    "description": "Elizabeth Bennet and Mr Darcy navigate pride, class and first impressions in Regency England.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439518-M.jpg?default=false"
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "category": "Classics",
+    "isbn": "9780743273565",
+    "publishedYear": 1925,
+    "totalCopies": 3,
+    "description": "Narrator Nick Carraway recounts Jay Gatsby's doomed pursuit of wealth and lost love in Jazz Age New York.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780743273565-M.jpg?default=false"
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J. D. Salinger",
+    "category": "Classics",
+    "isbn": "9780316769488",
+    "publishedYear": 1951,
+    "totalCopies": 4,
+    "description": "Sixteen-year-old Holden Caulfield wanders New York after being expelled from prep school.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780316769488-M.jpg?default=false"
+  },
+  {
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "category": "Dystopian",
+    "isbn": "9780060850524",
+    "publishedYear": 1932,
+    "totalCopies": 6,
+    "description": "A future society engineered for stability and pleasure is questioned by an outsider.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060850524-M.jpg?default=false"
+  },
+  {
+    "title": "Jane Eyre",
+    "author": "Charlotte Bronte",
+    "category": "Classics",
+    "isbn": "9780141441146",
+    "publishedYear": 1847,
+    "totalCopies": 4,
+    "description": "An orphaned governess finds love and moral independence at Thornfield Hall.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141441146-M.jpg?default=false"
+  },
+  {
+    "title": "Wuthering Heights",
+    "author": "Emily Bronte",
+    "category": "Classics",
+    "isbn": "9780141439556",
+    "publishedYear": 1847,
+    "totalCopies": 7,
+    "description": "A turbulent love and revenge story unfolds across two families on the Yorkshire moors.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439556-M.jpg?default=false"
+  },
+  {
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "category": "Classics",
+    "isbn": "9780141439563",
+    "publishedYear": 1861,
+    "totalCopies": 4,
+    "description": "Orphan Pip rises from rural poverty to London society under a mysterious benefactor.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439563-M.jpg?default=false"
+  },
+  {
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "category": "Classics",
+    "isbn": "9780141439600",
+    "publishedYear": 1859,
+    "totalCopies": 6,
+    "description": "Lives intertwine in London and Paris during the upheaval of the French Revolution.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439600-M.jpg?default=false"
+  },
+  {
+    "title": "Oliver Twist",
+    "author": "Charles Dickens",
+    "category": "Classics",
+    "isbn": "9780141439747",
+    "publishedYear": 1838,
+    "totalCopies": 6,
+    "description": "An orphan escapes a workhouse and falls in with London's criminal underworld.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439747-M.jpg?default=false"
+  },
+  {
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "category": "Classics",
+    "isbn": "9780142437247",
+    "publishedYear": 1851,
+    "totalCopies": 8,
+    "description": "Captain Ahab's obsessive hunt for the white whale drives the crew of the Pequod toward ruin.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780142437247-M.jpg?default=false"
+  },
+  {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "category": "Classics",
+    "isbn": "9780140449136",
+    "publishedYear": 1866,
+    "totalCopies": 3,
+    "description": "A destitute student commits murder and is tormented by guilt in St Petersburg.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140449136-M.jpg?default=false"
+  },
+  {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "category": "Classics",
+    "isbn": "9780374528379",
+    "publishedYear": 1880,
+    "totalCopies": 8,
+    "description": "Three brothers and their father collide in a story of faith, doubt, murder and morality.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780374528379-M.jpg?default=false"
+  },
+  {
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "category": "Classics",
+    "isbn": "9780140447934",
+    "publishedYear": 1869,
+    "totalCopies": 7,
+    "description": "Five aristocratic families live through Napoleon's invasion of Russia.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140447934-M.jpg?default=false"
+  },
+  {
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "category": "Classics",
+    "isbn": "9780143035008",
+    "publishedYear": 1878,
+    "totalCopies": 4,
+    "description": "A married woman's affair with a count unravels her life in imperial Russian society.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780143035008-M.jpg?default=false"
+  },
+  {
+    "title": "The Odyssey",
+    "author": "Homer",
+    "category": "Classics",
+    "isbn": "9780140268867",
+    "publishedYear": null,
+    "totalCopies": 7,
+    "description": "Odysseus struggles for ten years to return home to Ithaca after the Trojan War.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140268867-M.jpg?default=false"
+  },
+  {
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes",
+    "category": "Classics",
+    "isbn": "9780060934347",
+    "publishedYear": 1605,
+    "totalCopies": 4,
+    "description": "A would-be knight and his squire Sancho Panza set out to revive chivalry and meet reality instead.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060934347-M.jpg?default=false"
+  },
+  {
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "category": "Classics",
+    "isbn": "9780141439570",
+    "publishedYear": 1890,
+    "totalCopies": 5,
+    "description": "A beautiful young man stays unchanged while his portrait absorbs the marks of his corruption.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439570-M.jpg?default=false"
+  },
+  {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "category": "Classics",
+    "isbn": "9780141439471",
+    "publishedYear": 1818,
+    "totalCopies": 5,
+    "description": "Victor Frankenstein's experiment in creating life leads to tragedy for creator and creature.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439471-M.jpg?default=false"
+  },
+  {
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "category": "Classics",
+    "isbn": "9780141439846",
+    "publishedYear": 1897,
+    "totalCopies": 7,
+    "description": "A group of friends unite to stop Count Dracula's spread from Transylvania to England.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439846-M.jpg?default=false"
+  },
+  {
+    "title": "Lord of the Flies",
+    "author": "William Golding",
+    "category": "Fiction",
+    "isbn": "9780399501487",
+    "publishedYear": 1954,
+    "totalCopies": 7,
+    "description": "Stranded schoolboys on an island descend from order into savagery.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780399501487-M.jpg?default=false"
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "category": "Dystopian",
+    "isbn": "9781451673319",
+    "publishedYear": 1953,
+    "totalCopies": 7,
+    "description": "In a future where books are burned, fireman Guy Montag begins to question his work.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781451673319-M.jpg?default=false"
+  },
+  {
+    "title": "The Old Man and the Sea",
+    "author": "Ernest Hemingway",
+    "category": "Fiction",
+    "isbn": "9780684801223",
+    "publishedYear": 1952,
+    "totalCopies": 8,
+    "description": "An aging Cuban fisherman battles a giant marlin far out in the Gulf Stream.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780684801223-M.jpg?default=false"
+  },
+  {
+    "title": "One Hundred Years of Solitude",
+    "author": "Gabriel Garcia Marquez",
+    "category": "Fiction",
+    "isbn": "9780060883287",
+    "publishedYear": 1967,
+    "totalCopies": 3,
+    "description": "Seven generations of the Buendia family rise and fall in the mythical town of Macondo.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060883287-M.jpg?default=false"
+  },
+  {
+    "title": "Love in the Time of Cholera",
+    "author": "Gabriel Garcia Marquez",
+    "category": "Romance",
+    "isbn": "9780307389732",
+    "publishedYear": 1985,
+    "totalCopies": 3,
+    "description": "Florentino Ariza waits more than fifty years to win the woman he loved in youth.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780307389732-M.jpg?default=false"
+  },
+  {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "category": "Fiction",
+    "isbn": "9780062315007",
+    "publishedYear": 1988,
+    "totalCopies": 3,
+    "description": "A shepherd boy journeys from Spain to Egypt in search of treasure and his personal legend.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780062315007-M.jpg?default=false"
+  },
+  {
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "category": "Fiction",
+    "isbn": "9781594631931",
+    "publishedYear": 2003,
+    "totalCopies": 5,
+    "description": "A man returns to Afghanistan to atone for a childhood betrayal of his closest friend.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781594631931-M.jpg?default=false"
+  },
+  {
+    "title": "A Thousand Splendid Suns",
+    "author": "Khaled Hosseini",
+    "category": "Fiction",
+    "isbn": "9781594483851",
+    "publishedYear": 2007,
+    "totalCopies": 4,
+    "description": "Two Afghan women form an unlikely bond through decades of war and hardship.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781594483851-M.jpg?default=false"
+  },
+  {
+    "title": "Life of Pi",
+    "author": "Yann Martel",
+    "category": "Fiction",
+    "isbn": "9780156027328",
+    "publishedYear": 2001,
+    "totalCopies": 6,
+    "description": "A boy survives 227 days on a lifeboat in the Pacific with a Bengal tiger.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780156027328-M.jpg?default=false"
+  },
+  {
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "category": "Fiction",
+    "isbn": "9780375842207",
+    "publishedYear": 2005,
+    "totalCopies": 4,
+    "description": "Narrated by Death, a young girl steals books while hiding a Jewish man in Nazi Germany.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780375842207-M.jpg?default=false"
+  },
+  {
+    "title": "Of Mice and Men",
+    "author": "John Steinbeck",
+    "category": "Classics",
+    "isbn": "9780140177398",
+    "publishedYear": 1937,
+    "totalCopies": 4,
+    "description": "Two migrant farm workers chase a modest dream of land of their own in California.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140177398-M.jpg?default=false"
+  },
+  {
+    "title": "The Grapes of Wrath",
+    "author": "John Steinbeck",
+    "category": "Classics",
+    "isbn": "9780143039433",
+    "publishedYear": 1939,
+    "totalCopies": 6,
+    "description": "The Joad family leaves the Dust Bowl for California searching for work and dignity.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780143039433-M.jpg?default=false"
+  },
+  {
+    "title": "Slaughterhouse-Five",
+    "author": "Kurt Vonnegut",
+    "category": "Science Fiction",
+    "isbn": "9780385333849",
+    "publishedYear": 1969,
+    "totalCopies": 6,
+    "description": "Billy Pilgrim becomes unstuck in time, moving between the bombing of Dresden and an alien zoo.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780385333849-M.jpg?default=false"
+  },
+  {
+    "title": "Catch-22",
+    "author": "Joseph Heller",
+    "category": "Classics",
+    "isbn": "9781451626650",
+    "publishedYear": 1961,
+    "totalCopies": 6,
+    "description": "Captain Yossarian tries to survive the absurd bureaucratic logic of wartime bombing missions.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781451626650-M.jpg?default=false"
+  },
+  {
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "category": "Philosophy",
+    "isbn": "9780679720201",
+    "publishedYear": 1942,
+    "totalCopies": 7,
+    "description": "A detached clerk in Algiers commits a senseless killing and faces society's judgment.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780679720201-M.jpg?default=false"
+  },
+  {
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "category": "Classics",
+    "isbn": "9780553213690",
+    "publishedYear": 1915,
+    "totalCopies": 8,
+    "description": "Gregor Samsa wakes one morning transformed into a giant insect and loses his place in the family.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780553213690-M.jpg?default=false"
+  },
+  {
+    "title": "Beloved",
+    "author": "Toni Morrison",
+    "category": "Fiction",
+    "isbn": "9781400033416",
+    "publishedYear": 1987,
+    "totalCopies": 6,
+    "description": "A formerly enslaved woman is haunted by the past and by a mysterious young visitor.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781400033416-M.jpg?default=false"
+  },
+  {
+    "title": "The Color Purple",
+    "author": "Alice Walker",
+    "category": "Fiction",
+    "isbn": "9780156031820",
+    "publishedYear": 1982,
+    "totalCopies": 4,
+    "description": "Celie finds her voice and strength through letters written across decades in the American South.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780156031820-M.jpg?default=false"
+  },
+  {
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "category": "Literature",
+    "isbn": "9780385474542",
+    "publishedYear": 1958,
+    "totalCopies": 7,
+    "description": "Okonkwo, a proud Igbo leader, sees his world upended by colonial rule and missionaries.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780385474542-M.jpg?default=false"
+  },
+  {
+    "title": "Midnight's Children",
+    "author": "Salman Rushdie",
+    "category": "Literature",
+    "isbn": "9780812976533",
+    "publishedYear": 1981,
+    "totalCopies": 4,
+    "description": "Saleem Sinai, born at the moment of India's independence, is linked to the nation's fate.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780812976533-M.jpg?default=false"
+  },
+  {
+    "title": "The God of Small Things",
+    "author": "Arundhati Roy",
+    "category": "Literature",
+    "isbn": "9780812979657",
+    "publishedYear": 1997,
+    "totalCopies": 5,
+    "description": "Fraternal twins in Kerala carry the consequences of a forbidden love and a tragic childhood summer.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780812979657-M.jpg?default=false"
+  },
+  {
+    "title": "A Suitable Boy",
+    "author": "Vikram Seth",
+    "category": "Literature",
+    "isbn": "9780060786526",
+    "publishedYear": 1993,
+    "totalCopies": 3,
+    "description": "A mother searches for a husband for her daughter in newly independent India.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060786526-M.jpg?default=false"
+  },
+  {
+    "title": "The White Tiger",
+    "author": "Aravind Adiga",
+    "category": "Literature",
+    "isbn": "9781416562597",
+    "publishedYear": 2008,
+    "totalCopies": 5,
+    "description": "A driver's darkly comic letters reveal his rise from rural poverty to entrepreneur in modern India.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781416562597-M.jpg?default=false"
+  },
+  {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "category": "Fantasy",
+    "isbn": "9780747532699",
+    "publishedYear": 1997,
+    "totalCopies": 5,
+    "description": "An orphan learns he is a wizard and begins his first year at Hogwarts.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780747532699-M.jpg?default=false"
+  },
+  {
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J.K. Rowling",
+    "category": "Fantasy",
+    "isbn": "9780747538486",
+    "publishedYear": 1998,
+    "totalCopies": 5,
+    "description": "Harry's second year at Hogwarts is threatened by a hidden chamber and a monster within.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780747538486-M.jpg?default=false"
+  },
+  {
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J.K. Rowling",
+    "category": "Fantasy",
+    "isbn": "9780747542155",
+    "publishedYear": 1999,
+    "totalCopies": 4,
+    "description": "Harry learns that a notorious prisoner has escaped and may be hunting him.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780747542155-M.jpg?default=false"
+  },
+  {
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J.K. Rowling",
+    "category": "Fantasy",
+    "isbn": "9780747546245",
+    "publishedYear": 2000,
+    "totalCopies": 3,
+    "description": "Harry is mysteriously entered into the dangerous Triwizard Tournament.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780747546245-M.jpg?default=false"
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "category": "Fantasy",
+    "isbn": "9780547928227",
+    "publishedYear": 1937,
+    "totalCopies": 5,
+    "description": "Bilbo Baggins joins thirteen dwarves on a quest to reclaim a treasure guarded by a dragon.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780547928227-M.jpg?default=false"
+  },
+  {
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "category": "Fantasy",
+    "isbn": "9780547928210",
+    "publishedYear": 1954,
+    "totalCopies": 6,
+    "description": "Frodo inherits the One Ring and sets out with companions to destroy it.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780547928210-M.jpg?default=false"
+  },
+  {
+    "title": "The Two Towers",
+    "author": "J.R.R. Tolkien",
+    "category": "Fantasy",
+    "isbn": "9780547928203",
+    "publishedYear": 1954,
+    "totalCopies": 7,
+    "description": "The Fellowship is broken as war gathers over Rohan and Frodo presses on toward Mordor.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780547928203-M.jpg?default=false"
+  },
+  {
+    "title": "The Return of the King",
+    "author": "J.R.R. Tolkien",
+    "category": "Fantasy",
+    "isbn": "9780547928197",
+    "publishedYear": 1955,
+    "totalCopies": 6,
+    "description": "The final battle for Middle-earth is joined while Frodo and Sam near Mount Doom.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780547928197-M.jpg?default=false"
+  },
+  {
+    "title": "The Lion, the Witch and the Wardrobe",
+    "author": "C. S. Lewis",
+    "category": "Fantasy",
+    "isbn": "9780064404990",
+    "publishedYear": 1950,
+    "totalCopies": 4,
+    "description": "Four siblings step through a wardrobe into Narnia, ruled by the White Witch.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780064404990-M.jpg?default=false"
+  },
+  {
+    "title": "A Game of Thrones",
+    "author": "George R. R. Martin",
+    "category": "Fantasy",
+    "isbn": "9780553593716",
+    "publishedYear": 1996,
+    "totalCopies": 3,
+    "description": "Noble families vie for the Iron Throne while an ancient threat stirs in the north.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780553593716-M.jpg?default=false"
+  },
+  {
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "category": "Fantasy",
+    "isbn": "9780756404741",
+    "publishedYear": 2007,
+    "totalCopies": 8,
+    "description": "Kvothe, now a quiet innkeeper, tells the story of how he became a legend.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780756404741-M.jpg?default=false"
+  },
+  {
+    "title": "Good Omens",
+    "author": "Terry Pratchett and Neil Gaiman",
+    "category": "Fantasy",
+    "isbn": "9780060853983",
+    "publishedYear": 1990,
+    "totalCopies": 7,
+    "description": "An angel and a demon team up to prevent the apocalypse they have grown comfortable avoiding.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060853983-M.jpg?default=false"
+  },
+  {
+    "title": "American Gods",
+    "author": "Neil Gaiman",
+    "category": "Fantasy",
+    "isbn": "9780380789030",
+    "publishedYear": 2001,
+    "totalCopies": 3,
+    "description": "Ex-convict Shadow Moon is drawn into a war between old gods and new ones across America.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780380789030-M.jpg?default=false"
+  },
+  {
+    "title": "Percy Jackson and the Lightning Thief",
+    "author": "Rick Riordan",
+    "category": "Fantasy",
+    "isbn": "9780786838653",
+    "publishedYear": 2005,
+    "totalCopies": 5,
+    "description": "A boy discovers he is the son of Poseidon and must stop a war among the gods.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780786838653-M.jpg?default=false"
+  },
+  {
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "category": "Children",
+    "isbn": "9780141439761",
+    "publishedYear": 1865,
+    "totalCopies": 4,
+    "description": "Alice follows a white rabbit down a hole into a world of nonsense and wordplay.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439761-M.jpg?default=false"
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "category": "Science Fiction",
+    "isbn": "9780441172719",
+    "publishedYear": 1965,
+    "totalCopies": 5,
+    "description": "Paul Atreides is thrust into a struggle over the desert planet Arrakis and its spice.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780441172719-M.jpg?default=false"
+  },
+  {
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "category": "Science Fiction",
+    "isbn": "9780553293357",
+    "publishedYear": 1951,
+    "totalCopies": 8,
+    "description": "Mathematician Hari Seldon plans to shorten the dark age following the fall of a galactic empire.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780553293357-M.jpg?default=false"
+  },
+  {
+    "title": "I, Robot",
+    "author": "Isaac Asimov",
+    "category": "Science Fiction",
+    "isbn": "9780553382563",
+    "publishedYear": 1950,
+    "totalCopies": 8,
+    "description": "Linked stories explore the Three Laws of Robotics and their unexpected consequences.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780553382563-M.jpg?default=false"
+  },
+  {
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "category": "Science Fiction",
+    "isbn": "9780812550702",
+    "publishedYear": 1985,
+    "totalCopies": 5,
+    "description": "A gifted child is trained at Battle School to command humanity's fleet against an alien threat.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780812550702-M.jpg?default=false"
+  },
+  {
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "category": "Science Fiction",
+    "isbn": "9780441569595",
+    "publishedYear": 1984,
+    "totalCopies": 5,
+    "description": "A washed-up hacker is hired for one last job in cyberspace in this foundational cyberpunk novel.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780441569595-M.jpg?default=false"
+  },
+  {
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "category": "Science Fiction",
+    "isbn": "9780345391803",
+    "publishedYear": 1979,
+    "totalCopies": 4,
+    "description": "Arthur Dent escapes Earth's demolition and travels the galaxy with an eccentric guidebook.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780345391803-M.jpg?default=false"
+  },
+  {
+    "title": "Ready Player One",
+    "author": "Ernest Cline",
+    "category": "Science Fiction",
+    "isbn": "9780307887443",
+    "publishedYear": 2011,
+    "totalCopies": 6,
+    "description": "A teenager hunts for an Easter egg in a virtual world to inherit its creator's fortune.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780307887443-M.jpg?default=false"
+  },
+  {
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "category": "Science Fiction",
+    "isbn": "9780553418026",
+    "publishedYear": 2011,
+    "totalCopies": 5,
+    "description": "Astronaut Mark Watney must survive alone on Mars using science and ingenuity.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780553418026-M.jpg?default=false"
+  },
+  {
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "category": "Science Fiction",
+    "isbn": "9780593135204",
+    "publishedYear": 2021,
+    "totalCopies": 6,
+    "description": "A lone astronaut wakes up light-years from home with a mission to save Earth.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780593135204-M.jpg?default=false"
+  },
+  {
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "category": "Science Fiction",
+    "isbn": "9780441478125",
+    "publishedYear": 1969,
+    "totalCopies": 8,
+    "description": "An envoy visits a planet whose people have no fixed gender and must navigate its politics.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780441478125-M.jpg?default=false"
+  },
+  {
+    "title": "Solaris",
+    "author": "Stanislaw Lem",
+    "category": "Science Fiction",
+    "isbn": "9780156027601",
+    "publishedYear": 1961,
+    "totalCopies": 3,
+    "description": "Scientists orbiting a mysterious ocean planet confront manifestations of their own memories.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780156027601-M.jpg?default=false"
+  },
+  {
+    "title": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "category": "Dystopian",
+    "isbn": "9780439023528",
+    "publishedYear": 2008,
+    "totalCopies": 7,
+    "description": "Katniss Everdeen volunteers for a televised fight to the death to save her sister.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780439023528-M.jpg?default=false"
+  },
+  {
+    "title": "The Handmaid's Tale",
+    "author": "Margaret Atwood",
+    "category": "Dystopian",
+    "isbn": "9780385490818",
+    "publishedYear": 1985,
+    "totalCopies": 6,
+    "description": "In a theocratic regime, a woman is forced to serve as a handmaid for a ruling couple.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780385490818-M.jpg?default=false"
+  },
+  {
+    "title": "Station Eleven",
+    "author": "Emily St. John Mandel",
+    "category": "Dystopian",
+    "isbn": "9780385353304",
+    "publishedYear": 2014,
+    "totalCopies": 8,
+    "description": "A traveling theatre troupe performs Shakespeare in the aftermath of a collapsing pandemic.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780385353304-M.jpg?default=false"
+  },
+  {
+    "title": "A Wrinkle in Time",
+    "author": "Madeleine L'Engle",
+    "category": "Children",
+    "isbn": "9780312367541",
+    "publishedYear": 1962,
+    "totalCopies": 7,
+    "description": "Meg Murry travels through space and time to rescue her father from a dark force.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780312367541-M.jpg?default=false"
+  },
+  {
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupery",
+    "category": "Children",
+    "isbn": "9780156012195",
+    "publishedYear": 1943,
+    "totalCopies": 5,
+    "description": "A pilot stranded in the desert meets a young prince who has travelled from a tiny planet.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780156012195-M.jpg?default=false"
+  },
+  {
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "category": "Mystery & Thriller",
+    "isbn": "9780307474278",
+    "publishedYear": 2003,
+    "totalCopies": 3,
+    "description": "A symbologist races to decode a trail of clues hidden in art and history.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780307474278-M.jpg?default=false"
+  },
+  {
+    "title": "Angels & Demons",
+    "author": "Dan Brown",
+    "category": "Mystery & Thriller",
+    "isbn": "9781416524793",
+    "publishedYear": 2000,
+    "totalCopies": 3,
+    "description": "Robert Langdon pursues an ancient brotherhood threatening the Vatican.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781416524793-M.jpg?default=false"
+  },
+  {
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "category": "Mystery & Thriller",
+    "isbn": "9780307588371",
+    "publishedYear": 2012,
+    "totalCopies": 7,
+    "description": "When his wife disappears on their anniversary, a husband becomes the prime suspect.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780307588371-M.jpg?default=false"
+  },
+  {
+    "title": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson",
+    "category": "Mystery & Thriller",
+    "isbn": "9780307454546",
+    "publishedYear": 2005,
+    "totalCopies": 7,
+    "description": "A journalist and a hacker investigate a decades-old disappearance in a powerful Swedish family.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780307454546-M.jpg?default=false"
+  },
+  {
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "category": "Mystery & Thriller",
+    "isbn": "9780062073488",
+    "publishedYear": 1939,
+    "totalCopies": 8,
+    "description": "Ten strangers are lured to an island and killed one by one.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780062073488-M.jpg?default=false"
+  },
+  {
+    "title": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "category": "Mystery & Thriller",
+    "isbn": "9780062693662",
+    "publishedYear": 1934,
+    "totalCopies": 5,
+    "description": "Detective Hercule Poirot investigates a murder aboard a snowbound train.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780062693662-M.jpg?default=false"
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "author": "Thomas Harris",
+    "category": "Mystery & Thriller",
+    "isbn": "9780312924584",
+    "publishedYear": 1988,
+    "totalCopies": 6,
+    "description": "An FBI trainee seeks help from imprisoned Dr Hannibal Lecter to catch a serial killer.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780312924584-M.jpg?default=false"
+  },
+  {
+    "title": "The Girl on the Train",
+    "author": "Paula Hawkins",
+    "category": "Mystery & Thriller",
+    "isbn": "9781594634024",
+    "publishedYear": 2015,
+    "totalCopies": 3,
+    "description": "A commuter becomes entangled in a missing-person case she glimpses from her daily train.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781594634024-M.jpg?default=false"
+  },
+  {
+    "title": "The Shining",
+    "author": "Stephen King",
+    "category": "Mystery & Thriller",
+    "isbn": "9780307743657",
+    "publishedYear": 1977,
+    "totalCopies": 7,
+    "description": "A winter caretaker's family is haunted by the isolated Overlook Hotel.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780307743657-M.jpg?default=false"
+  },
+  {
+    "title": "The Road",
+    "author": "Cormac McCarthy",
+    "category": "Fiction",
+    "isbn": "9780307387899",
+    "publishedYear": 2006,
+    "totalCopies": 4,
+    "description": "A father and son walk through a burned America, carrying fire and hope.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780307387899-M.jpg?default=false"
+  },
+  {
+    "title": "Rebecca",
+    "author": "Daphne du Maurier",
+    "category": "Mystery & Thriller",
+    "isbn": "9780380730407",
+    "publishedYear": 1938,
+    "totalCopies": 7,
+    "description": "A young bride is haunted by the memory of her husband's first wife at Manderley.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780380730407-M.jpg?default=false"
+  },
+  {
+    "title": "Memoirs of a Geisha",
+    "author": "Arthur Golden",
+    "category": "Fiction",
+    "isbn": "9780679781585",
+    "publishedYear": 1997,
+    "totalCopies": 6,
+    "description": "A fisherman's daughter is sold into a geisha house in pre-war Kyoto.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780679781585-M.jpg?default=false"
+  },
+  {
+    "title": "The Secret History",
+    "author": "Donna Tartt",
+    "category": "Fiction",
+    "isbn": "9781400031702",
+    "publishedYear": 1992,
+    "totalCopies": 4,
+    "description": "A circle of classics students at a New England college are bound by a terrible secret.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781400031702-M.jpg?default=false"
+  },
+  {
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "category": "Classics",
+    "isbn": "9780147514011",
+    "publishedYear": 1868,
+    "totalCopies": 8,
+    "description": "The four March sisters grow up in Civil War-era New England.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780147514011-M.jpg?default=false"
+  },
+  {
+    "title": "Les Miserables",
+    "author": "Victor Hugo",
+    "category": "Classics",
+    "isbn": "9780451419439",
+    "publishedYear": 1862,
+    "totalCopies": 4,
+    "description": "Ex-convict Jean Valjean seeks redemption while pursued by the inspector Javert.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780451419439-M.jpg?default=false"
+  },
+  {
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "category": "Classics",
+    "isbn": "9780140449266",
+    "publishedYear": 1844,
+    "totalCopies": 8,
+    "description": "Wrongly imprisoned Edmond Dantes escapes and plots an elaborate revenge.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140449266-M.jpg?default=false"
+  },
+  {
+    "title": "The Three Musketeers",
+    "author": "Alexandre Dumas",
+    "category": "Classics",
+    "isbn": "9780140449679",
+    "publishedYear": 1844,
+    "totalCopies": 5,
+    "description": "Young d'Artagnan joins three royal musketeers in adventure and intrigue at the French court.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140449679-M.jpg?default=false"
+  },
+  {
+    "title": "Robinson Crusoe",
+    "author": "Daniel Defoe",
+    "category": "Classics",
+    "isbn": "9780141439822",
+    "publishedYear": 1719,
+    "totalCopies": 7,
+    "description": "A shipwrecked sailor survives for decades on a remote island.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439822-M.jpg?default=false"
+  },
+  {
+    "title": "Gulliver's Travels",
+    "author": "Jonathan Swift",
+    "category": "Classics",
+    "isbn": "9780141439495",
+    "publishedYear": 1726,
+    "totalCopies": 4,
+    "description": "Lemuel Gulliver's voyages to strange lands satirize human nature and politics.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141439495-M.jpg?default=false"
+  },
+  {
+    "title": "Heart of Darkness",
+    "author": "Joseph Conrad",
+    "category": "Classics",
+    "isbn": "9780141441672",
+    "publishedYear": 1899,
+    "totalCopies": 7,
+    "description": "Marlow travels up the Congo River to find the enigmatic ivory trader Kurtz.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780141441672-M.jpg?default=false"
+  },
+  {
+    "title": "Siddhartha",
+    "author": "Hermann Hesse",
+    "category": "Philosophy",
+    "isbn": "9780553208849",
+    "publishedYear": 1922,
+    "totalCopies": 3,
+    "description": "A young man in ancient India searches for enlightenment across many ways of life.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780553208849-M.jpg?default=false"
+  },
+  {
+    "title": "The Trial",
+    "author": "Franz Kafka",
+    "category": "Classics",
+    "isbn": "9780805209990",
+    "publishedYear": 1925,
+    "totalCopies": 6,
+    "description": "Josef K. is arrested and prosecuted by an inaccessible authority for an unnamed crime.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780805209990-M.jpg?default=false"
+  },
+  {
+    "title": "Candide",
+    "author": "Voltaire",
+    "category": "Philosophy",
+    "isbn": "9780486266893",
+    "publishedYear": 1759,
+    "totalCopies": 8,
+    "description": "A naive young man endures calamities that test his teacher's optimism.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780486266893-M.jpg?default=false"
+  },
+  {
+    "title": "The Sun Also Rises",
+    "author": "Ernest Hemingway",
+    "category": "Classics",
+    "isbn": "9780743297332",
+    "publishedYear": 1926,
+    "totalCopies": 3,
+    "description": "Disillusioned expatriates travel from Paris to the bullfights of Pamplona.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780743297332-M.jpg?default=false"
+  },
+  {
+    "title": "A Farewell to Arms",
+    "author": "Ernest Hemingway",
+    "category": "Classics",
+    "isbn": "9780684801469",
+    "publishedYear": 1929,
+    "totalCopies": 5,
+    "description": "An American ambulance driver falls in love with a nurse on the Italian front of World War I.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780684801469-M.jpg?default=false"
+  },
+  {
+    "title": "East of Eden",
+    "author": "John Steinbeck",
+    "category": "Classics",
+    "isbn": "9780142000656",
+    "publishedYear": 1952,
+    "totalCopies": 7,
+    "description": "Two families in California's Salinas Valley echo the story of Cain and Abel.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780142000656-M.jpg?default=false"
+  },
+  {
+    "title": "The Bell Jar",
+    "author": "Sylvia Plath",
+    "category": "Fiction",
+    "isbn": "9780060837020",
+    "publishedYear": 1963,
+    "totalCopies": 8,
+    "description": "A talented young woman slips into depression during an internship in New York.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060837020-M.jpg?default=false"
+  },
+  {
+    "title": "On the Road",
+    "author": "Jack Kerouac",
+    "category": "Classics",
+    "isbn": "9780140283297",
+    "publishedYear": 1957,
+    "totalCopies": 3,
+    "description": "Sal Paradise and Dean Moriarty crisscross postwar America in search of freedom and meaning.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140283297-M.jpg?default=false"
+  },
+  {
+    "title": "Mrs Dalloway",
+    "author": "Virginia Woolf",
+    "category": "Classics",
+    "isbn": "9780156628709",
+    "publishedYear": 1925,
+    "totalCopies": 6,
+    "description": "A single day in post-war London follows Clarissa Dalloway as she prepares for a party.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780156628709-M.jpg?default=false"
+  },
+  {
+    "title": "A Room of One's Own",
+    "author": "Virginia Woolf",
+    "category": "Literature",
+    "isbn": "9780156787338",
+    "publishedYear": 1929,
+    "totalCopies": 8,
+    "description": "An extended essay on women, money and the space needed to write fiction.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780156787338-M.jpg?default=false"
+  },
+  {
+    "title": "The Remains of the Day",
+    "author": "Kazuo Ishiguro",
+    "category": "Fiction",
+    "isbn": "9780679731726",
+    "publishedYear": 1989,
+    "totalCopies": 7,
+    "description": "An English butler reflects on duty, dignity and missed chances in his service.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780679731726-M.jpg?default=false"
+  },
+  {
+    "title": "Never Let Me Go",
+    "author": "Kazuo Ishiguro",
+    "category": "Fiction",
+    "isbn": "9781400078776",
+    "publishedYear": 2005,
+    "totalCopies": 7,
+    "description": "Students at an English boarding school slowly discover the purpose of their existence.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781400078776-M.jpg?default=false"
+  },
+  {
+    "title": "Norwegian Wood",
+    "author": "Haruki Murakami",
+    "category": "Romance",
+    "isbn": "9780375704024",
+    "publishedYear": 1987,
+    "totalCopies": 7,
+    "description": "Toru Watanabe looks back on love, loss and friendship in 1960s Tokyo.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780375704024-M.jpg?default=false"
+  },
+  {
+    "title": "Kafka on the Shore",
+    "author": "Haruki Murakami",
+    "category": "Fiction",
+    "isbn": "9781400079278",
+    "publishedYear": 2002,
+    "totalCopies": 6,
+    "description": "A teenage runaway and an aging man who talks to cats follow intertwined, surreal paths.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781400079278-M.jpg?default=false"
+  },
+  {
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "isbn": "9780062316097",
+    "publishedYear": 2011,
+    "totalCopies": 6,
+    "description": "A sweeping history of how Homo sapiens came to dominate the planet.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780062316097-M.jpg?default=false"
+  },
+  {
+    "title": "Homo Deus",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "isbn": "9780062464316",
+    "publishedYear": 2015,
+    "totalCopies": 7,
+    "description": "A look at how technology and data may reshape humanity's future goals.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780062464316-M.jpg?default=false"
+  },
+  {
+    "title": "21 Lessons for the 21st Century",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "isbn": "9780525512172",
+    "publishedYear": 2018,
+    "totalCopies": 3,
+    "description": "Essays on the most pressing technological, political and social challenges of today.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780525512172-M.jpg?default=false"
+  },
+  {
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "category": "History",
+    "isbn": "9780393317558",
+    "publishedYear": 1997,
+    "totalCopies": 5,
+    "description": "Why some civilizations came to dominate others, explained through geography and biology.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780393317558-M.jpg?default=false"
+  },
+  {
+    "title": "A People's History of the United States",
+    "author": "Howard Zinn",
+    "category": "History",
+    "isbn": "9780062397348",
+    "publishedYear": 1980,
+    "totalCopies": 8,
+    "description": "American history told from the perspective of workers, women and marginalized groups.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780062397348-M.jpg?default=false"
+  },
+  {
+    "title": "India After Gandhi",
+    "author": "Ramachandra Guha",
+    "category": "History",
+    "isbn": "9780060958589",
+    "publishedYear": 2007,
+    "totalCopies": 5,
+    "description": "The history of the world's largest democracy since independence in 1947.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060958589-M.jpg?default=false"
+  },
+  {
+    "title": "The Prince",
+    "author": "Niccolo Machiavelli",
+    "category": "Philosophy",
+    "isbn": "9780140449150",
+    "publishedYear": 1532,
+    "totalCopies": 7,
+    "description": "A pragmatic treatise on acquiring and holding political power.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140449150-M.jpg?default=false"
+  },
+  {
+    "title": "The Republic",
+    "author": "Plato",
+    "category": "Philosophy",
+    "isbn": "9780140455113",
+    "publishedYear": null,
+    "totalCopies": 4,
+    "description": "A Socratic dialogue on justice, the ideal state and the philosopher king.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140455113-M.jpg?default=false"
+  },
+  {
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "category": "Philosophy",
+    "isbn": "9780812968255",
+    "publishedYear": 180,
+    "totalCopies": 5,
+    "description": "Private reflections of a Roman emperor on Stoic virtue and self-discipline.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780812968255-M.jpg?default=false"
+  },
+  {
+    "title": "Letters from a Stoic",
+    "author": "Seneca",
+    "category": "Philosophy",
+    "isbn": "9780140442106",
+    "publishedYear": 65,
+    "totalCopies": 3,
+    "description": "Practical letters on living well, facing death and mastering emotion.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140442106-M.jpg?default=false"
+  },
+  {
+    "title": "The Communist Manifesto",
+    "author": "Karl Marx and Friedrich Engels",
+    "category": "Philosophy",
+    "isbn": "9780140447576",
+    "publishedYear": 1848,
+    "totalCopies": 8,
+    "description": "A concise political pamphlet outlining class struggle and a vision of communism.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140447576-M.jpg?default=false"
+  },
+  {
+    "title": "The Wealth of Nations",
+    "author": "Adam Smith",
+    "category": "Business",
+    "isbn": "9780553585971",
+    "publishedYear": 1776,
+    "totalCopies": 3,
+    "description": "The foundational work of classical economics on markets, labour and trade.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780553585971-M.jpg?default=false"
+  },
+  {
+    "title": "Man's Search for Meaning",
+    "author": "Viktor E. Frankl",
+    "category": "Self-Help",
+    "isbn": "9780807014295",
+    "publishedYear": 1946,
+    "totalCopies": 3,
+    "description": "A psychiatrist's account of Auschwitz and the human drive to find purpose.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780807014295-M.jpg?default=false"
+  },
+  {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "category": "Self-Help",
+    "isbn": "9780735211292",
+    "publishedYear": 2018,
+    "totalCopies": 4,
+    "description": "A practical framework for building good habits and breaking bad ones through small changes.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780735211292-M.jpg?default=false"
+  },
+  {
+    "title": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey",
+    "category": "Self-Help",
+    "isbn": "9781982137274",
+    "publishedYear": 1989,
+    "totalCopies": 4,
+    "description": "A principle-centred approach to personal and professional effectiveness.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781982137274-M.jpg?default=false"
+  },
+  {
+    "title": "How to Win Friends and Influence People",
+    "author": "Dale Carnegie",
+    "category": "Self-Help",
+    "isbn": "9780671027032",
+    "publishedYear": 1936,
+    "totalCopies": 4,
+    "description": "Timeless advice on communication, empathy and building relationships.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780671027032-M.jpg?default=false"
+  },
+  {
+    "title": "Think and Grow Rich",
+    "author": "Napoleon Hill",
+    "category": "Self-Help",
+    "isbn": "9781585424337",
+    "publishedYear": 1937,
+    "totalCopies": 6,
+    "description": "A classic on mindset and persistence drawn from interviews with successful people.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781585424337-M.jpg?default=false"
+  },
+  {
+    "title": "The Power of Now",
+    "author": "Eckhart Tolle",
+    "category": "Self-Help",
+    "isbn": "9781577314806",
+    "publishedYear": 1997,
+    "totalCopies": 5,
+    "description": "A guide to spiritual awareness by living fully in the present moment.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781577314806-M.jpg?default=false"
+  },
+  {
+    "title": "Grit",
+    "author": "Angela Duckworth",
+    "category": "Self-Help",
+    "isbn": "9781501111112",
+    "publishedYear": 2016,
+    "totalCopies": 3,
+    "description": "Why passion and perseverance matter more than talent alone.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781501111112-M.jpg?default=false"
+  },
+  {
+    "title": "Mindset",
+    "author": "Carol S. Dweck",
+    "category": "Self-Help",
+    "isbn": "9780345472328",
+    "publishedYear": 2006,
+    "totalCopies": 3,
+    "description": "How believing abilities can grow shapes learning, success and relationships.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780345472328-M.jpg?default=false"
+  },
+  {
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "category": "Self-Help",
+    "isbn": "9781455586691",
+    "publishedYear": 2016,
+    "totalCopies": 4,
+    "description": "Rules for focused success in a distracted world.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781455586691-M.jpg?default=false"
+  },
+  {
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "category": "Self-Help",
+    "isbn": "9780062457714",
+    "publishedYear": 2016,
+    "totalCopies": 8,
+    "description": "A counterintuitive approach to choosing what truly matters in life.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780062457714-M.jpg?default=false"
+  },
+  {
+    "title": "Quiet",
+    "author": "Susan Cain",
+    "category": "Self-Help",
+    "isbn": "9780307352156",
+    "publishedYear": 2012,
+    "totalCopies": 5,
+    "description": "The power of introverts in a world that can't stop talking.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780307352156-M.jpg?default=false"
+  },
+  {
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "category": "Science",
+    "isbn": "9780374533557",
+    "publishedYear": 2011,
+    "totalCopies": 4,
+    "description": "Two systems of thought and the biases that shape judgement and decisions.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780374533557-M.jpg?default=false"
+  },
+  {
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert T. Kiyosaki",
+    "category": "Business",
+    "isbn": "9781612680194",
+    "publishedYear": 1997,
+    "totalCopies": 6,
+    "description": "Lessons about money and investing contrasting two father figures.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781612680194-M.jpg?default=false"
+  },
+  {
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "category": "Business",
+    "isbn": "9780857197689",
+    "publishedYear": 2020,
+    "totalCopies": 8,
+    "description": "Timeless lessons on how behaviour shapes wealth and financial decisions.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780857197689-M.jpg?default=false"
+  },
+  {
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "category": "Business",
+    "isbn": "9780307887894",
+    "publishedYear": 2011,
+    "totalCopies": 4,
+    "description": "A build-measure-learn method for creating successful startups under uncertainty.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780307887894-M.jpg?default=false"
+  },
+  {
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "category": "Business",
+    "isbn": "9780804139298",
+    "publishedYear": 2014,
+    "totalCopies": 6,
+    "description": "Notes on startups and how to build companies that create new things.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780804139298-M.jpg?default=false"
+  },
+  {
+    "title": "Outliers",
+    "author": "Malcolm Gladwell",
+    "category": "Business",
+    "isbn": "9780316017930",
+    "publishedYear": 2008,
+    "totalCopies": 6,
+    "description": "The hidden factors behind extraordinary success.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780316017930-M.jpg?default=false"
+  },
+  {
+    "title": "The Tipping Point",
+    "author": "Malcolm Gladwell",
+    "category": "Business",
+    "isbn": "9780316346627",
+    "publishedYear": 2000,
+    "totalCopies": 7,
+    "description": "How little things can make a big difference and ideas spread like epidemics.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780316346627-M.jpg?default=false"
+  },
+  {
+    "title": "Freakonomics",
+    "author": "Steven D. Levitt and Stephen J. Dubner",
+    "category": "Business",
+    "isbn": "9780060731335",
+    "publishedYear": 2005,
+    "totalCopies": 5,
+    "description": "A rogue economist explores the hidden side of everything.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060731335-M.jpg?default=false"
+  },
+  {
+    "title": "Educated",
+    "author": "Tara Westover",
+    "category": "Biography",
+    "isbn": "9780399590504",
+    "publishedYear": 2018,
+    "totalCopies": 8,
+    "description": "A memoir of growing up in a survivalist family and pursuing education against the odds.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780399590504-M.jpg?default=false"
+  },
+  {
+    "title": "Becoming",
+    "author": "Michelle Obama",
+    "category": "Biography",
+    "isbn": "9781524763138",
+    "publishedYear": 2018,
+    "totalCopies": 3,
+    "description": "The former First Lady's memoir of her roots, family and public life.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781524763138-M.jpg?default=false"
+  },
+  {
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "category": "Biography",
+    "isbn": "9780553296983",
+    "publishedYear": 1947,
+    "totalCopies": 5,
+    "description": "A teenage girl's diary written while hiding from the Nazis in Amsterdam.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780553296983-M.jpg?default=false"
+  },
+  {
+    "title": "Long Walk to Freedom",
+    "author": "Nelson Mandela",
+    "category": "Biography",
+    "isbn": "9780316548182",
+    "publishedYear": 1994,
+    "totalCopies": 7,
+    "description": "The autobiography of the anti-apartheid revolutionary and South Africa's first Black president.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780316548182-M.jpg?default=false"
+  },
+  {
+    "title": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam",
+    "category": "Biography",
+    "isbn": "9788173711466",
+    "publishedYear": 1999,
+    "totalCopies": 7,
+    "description": "The autobiography of India's missile scientist and eleventh President.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9788173711466-M.jpg?default=false"
+  },
+  {
+    "title": "The Story of My Experiments with Truth",
+    "author": "Mahatma Gandhi",
+    "category": "Biography",
+    "isbn": "9780486245935",
+    "publishedYear": 1927,
+    "totalCopies": 4,
+    "description": "Gandhi's autobiography tracing his early life and the development of his philosophy.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780486245935-M.jpg?default=false"
+  },
+  {
+    "title": "Steve Jobs",
+    "author": "Walter Isaacson",
+    "category": "Biography",
+    "isbn": "9781451648539",
+    "publishedYear": 2011,
+    "totalCopies": 8,
+    "description": "The authorized biography of Apple's co-founder based on over forty interviews.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781451648539-M.jpg?default=false"
+  },
+  {
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "category": "Science",
+    "isbn": "9780553380163",
+    "publishedYear": 1988,
+    "totalCopies": 5,
+    "description": "An accessible tour of black holes, the Big Bang and the nature of time.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780553380163-M.jpg?default=false"
+  },
+  {
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "category": "Science",
+    "isbn": "9780345539434",
+    "publishedYear": 1980,
+    "totalCopies": 4,
+    "description": "A journey through the universe and humanity's quest to understand it.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780345539434-M.jpg?default=false"
+  },
+  {
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "category": "Science",
+    "isbn": "9780198788607",
+    "publishedYear": 1976,
+    "totalCopies": 8,
+    "description": "A gene-centred view of evolution that popularised the idea of the meme.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780198788607-M.jpg?default=false"
+  },
+  {
+    "title": "Astrophysics for People in a Hurry",
+    "author": "Neil deGrasse Tyson",
+    "category": "Science",
+    "isbn": "9780393609394",
+    "publishedYear": 2017,
+    "totalCopies": 6,
+    "description": "A brisk introduction to the universe's biggest ideas.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780393609394-M.jpg?default=false"
+  },
+  {
+    "title": "The Gene",
+    "author": "Siddhartha Mukherjee",
+    "category": "Science",
+    "isbn": "9781476733524",
+    "publishedYear": 2016,
+    "totalCopies": 3,
+    "description": "An intimate and sweeping history of the gene and what it means for our future.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781476733524-M.jpg?default=false"
+  },
+  {
+    "title": "The Emperor of All Maladies",
+    "author": "Siddhartha Mukherjee",
+    "category": "Science",
+    "isbn": "9781439107959",
+    "publishedYear": 2010,
+    "totalCopies": 5,
+    "description": "A biography of cancer, from its earliest descriptions to modern treatments.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781439107959-M.jpg?default=false"
+  },
+  {
+    "title": "Silent Spring",
+    "author": "Rachel Carson",
+    "category": "Science",
+    "isbn": "9780618249060",
+    "publishedYear": 1962,
+    "totalCopies": 5,
+    "description": "The landmark exposé of pesticides that helped launch the environmental movement.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780618249060-M.jpg?default=false"
+  },
+  {
+    "title": "Surely You're Joking, Mr. Feynman!",
+    "author": "Richard P. Feynman",
+    "category": "Science",
+    "isbn": "9780393316049",
+    "publishedYear": 1985,
+    "totalCopies": 6,
+    "description": "Humorous adventures of the Nobel-winning physicist.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780393316049-M.jpg?default=false"
+  },
+  {
+    "title": "The Elegant Universe",
+    "author": "Brian Greene",
+    "category": "Science",
+    "isbn": "9780393338102",
+    "publishedYear": 1999,
+    "totalCopies": 6,
+    "description": "An introduction to string theory and the quest for a unified theory of physics.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780393338102-M.jpg?default=false"
+  },
+  {
+    "title": "A Short History of Nearly Everything",
+    "author": "Bill Bryson",
+    "category": "Science",
+    "isbn": "9780767908184",
+    "publishedYear": 2003,
+    "totalCopies": 4,
+    "description": "A witty journey through the history of science from the Big Bang to the rise of civilization.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780767908184-M.jpg?default=false"
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Technology",
+    "isbn": "9780132350884",
+    "publishedYear": 2008,
+    "totalCopies": 8,
+    "description": "A handbook of agile software craftsmanship for writing readable, maintainable code.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780132350884-M.jpg?default=false"
+  },
+  {
+    "title": "Clean Architecture",
+    "author": "Robert C. Martin",
+    "category": "Technology",
+    "isbn": "9780134494166",
+    "publishedYear": 2017,
+    "totalCopies": 8,
+    "description": "A craftsman's guide to software structure and design.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780134494166-M.jpg?default=false"
+  },
+  {
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt and David Thomas",
+    "category": "Technology",
+    "isbn": "9780135957059",
+    "publishedYear": 1999,
+    "totalCopies": 4,
+    "description": "Practical advice for becoming a better, more adaptable programmer.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780135957059-M.jpg?default=false"
+  },
+  {
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen et al.",
+    "category": "Technology",
+    "isbn": "9780262033848",
+    "publishedYear": 1990,
+    "totalCopies": 3,
+    "description": "A comprehensive reference to modern algorithms and their analysis.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780262033848-M.jpg?default=false"
+  },
+  {
+    "title": "Design Patterns",
+    "author": "Erich Gamma et al.",
+    "category": "Technology",
+    "isbn": "9780201633610",
+    "publishedYear": 1994,
+    "totalCopies": 7,
+    "description": "Twenty-three classic solutions to recurring object-oriented design problems.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780201633610-M.jpg?default=false"
+  },
+  {
+    "title": "Code Complete",
+    "author": "Steve McConnell",
+    "category": "Technology",
+    "isbn": "9780735619678",
+    "publishedYear": 1993,
+    "totalCopies": 8,
+    "description": "A practical handbook of software construction.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780735619678-M.jpg?default=false"
+  },
+  {
+    "title": "The Mythical Man-Month",
+    "author": "Frederick P. Brooks Jr.",
+    "category": "Technology",
+    "isbn": "9780201835953",
+    "publishedYear": 1975,
+    "totalCopies": 8,
+    "description": "Essays on software project management and why adding people to a late project makes it later.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780201835953-M.jpg?default=false"
+  },
+  {
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "category": "Technology",
+    "isbn": "9780134757599",
+    "publishedYear": 1999,
+    "totalCopies": 5,
+    "description": "Improving the design of existing code through disciplined, behaviour-preserving changes.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780134757599-M.jpg?default=false"
+  },
+  {
+    "title": "Structure and Interpretation of Computer Programs",
+    "author": "Harold Abelson and Gerald Jay Sussman",
+    "category": "Technology",
+    "isbn": "9780262510875",
+    "publishedYear": 1985,
+    "totalCopies": 3,
+    "description": "A classic introduction to programming and computational thinking.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780262510875-M.jpg?default=false"
+  },
+  {
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "category": "Technology",
+    "isbn": "9780596517748",
+    "publishedYear": 2008,
+    "totalCopies": 8,
+    "description": "A guide to the elegant, reliable subset of the JavaScript language.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780596517748-M.jpg?default=false"
+  },
+  {
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "category": "Technology",
+    "isbn": "9781593279509",
+    "publishedYear": 2011,
+    "totalCopies": 7,
+    "description": "A modern introduction to programming, with JavaScript as the language.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781593279509-M.jpg?default=false"
+  },
+  {
+    "title": "The C Programming Language",
+    "author": "Brian W. Kernighan and Dennis M. Ritchie",
+    "category": "Technology",
+    "isbn": "9780131103627",
+    "publishedYear": 1978,
+    "totalCopies": 3,
+    "description": "The definitive guide to C by its creators.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780131103627-M.jpg?default=false"
+  },
+  {
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "category": "Technology",
+    "isbn": "9781593279288",
+    "publishedYear": 2015,
+    "totalCopies": 5,
+    "description": "A hands-on, project-based introduction to programming with Python.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781593279288-M.jpg?default=false"
+  },
+  {
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "category": "Technology",
+    "isbn": "9781449373320",
+    "publishedYear": 2017,
+    "totalCopies": 6,
+    "description": "The big ideas behind reliable, scalable and maintainable data systems.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9781449373320-M.jpg?default=false"
+  },
+  {
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell and Peter Norvig",
+    "category": "Technology",
+    "isbn": "9780136042594",
+    "publishedYear": 1995,
+    "totalCopies": 4,
+    "description": "The leading textbook on artificial intelligence.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780136042594-M.jpg?default=false"
+  },
+  {
+    "title": "Deep Learning",
+    "author": "Ian Goodfellow, Yoshua Bengio and Aaron Courville",
+    "category": "Technology",
+    "isbn": "9780262035613",
+    "publishedYear": 2016,
+    "totalCopies": 6,
+    "description": "A comprehensive introduction to the theory and practice of deep neural networks.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780262035613-M.jpg?default=false"
+  },
+  {
+    "title": "Cracking the Coding Interview",
+    "author": "Gayle Laakmann McDowell",
+    "category": "Technology",
+    "isbn": "9780984782857",
+    "publishedYear": 2008,
+    "totalCopies": 3,
+    "description": "189 programming questions and solutions for technical interviews.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780984782857-M.jpg?default=false"
+  },
+  {
+    "title": "Charlie and the Chocolate Factory",
+    "author": "Roald Dahl",
+    "category": "Children",
+    "isbn": "9780142410318",
+    "publishedYear": 1964,
+    "totalCopies": 4,
+    "description": "Charlie Bucket wins a golden ticket to Willy Wonka's extraordinary factory.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780142410318-M.jpg?default=false"
+  },
+  {
+    "title": "Matilda",
+    "author": "Roald Dahl",
+    "category": "Children",
+    "isbn": "9780142410370",
+    "publishedYear": 1988,
+    "totalCopies": 5,
+    "description": "A gifted girl uses her wits and telekinesis against neglectful parents and a cruel headmistress.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780142410370-M.jpg?default=false"
+  },
+  {
+    "title": "The BFG",
+    "author": "Roald Dahl",
+    "category": "Children",
+    "isbn": "9780142410387",
+    "publishedYear": 1982,
+    "totalCopies": 8,
+    "description": "A young orphan befriends a Big Friendly Giant who blows good dreams into children's minds.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780142410387-M.jpg?default=false"
+  },
+  {
+    "title": "Charlotte's Web",
+    "author": "E. B. White",
+    "category": "Children",
+    "isbn": "9780064400558",
+    "publishedYear": 1952,
+    "totalCopies": 3,
+    "description": "A spider named Charlotte saves a pig named Wilbur with the words in her web.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780064400558-M.jpg?default=false"
+  },
+  {
+    "title": "Where the Wild Things Are",
+    "author": "Maurice Sendak",
+    "category": "Children",
+    "isbn": "9780060254926",
+    "publishedYear": 1963,
+    "totalCopies": 6,
+    "description": "Max sails to an island of wild creatures and becomes their king.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060254926-M.jpg?default=false"
+  },
+  {
+    "title": "The Giving Tree",
+    "author": "Shel Silverstein",
+    "category": "Children",
+    "isbn": "9780060256654",
+    "publishedYear": 1964,
+    "totalCopies": 5,
+    "description": "A tree gives everything it has to a boy as he grows from child to old man.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780060256654-M.jpg?default=false"
+  },
+  {
+    "title": "The Very Hungry Caterpillar",
+    "author": "Eric Carle",
+    "category": "Children",
+    "isbn": "9780399226908",
+    "publishedYear": 1969,
+    "totalCopies": 3,
+    "description": "A caterpillar eats his way through the week before becoming a butterfly.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780399226908-M.jpg?default=false"
+  },
+  {
+    "title": "Diary of a Wimpy Kid",
+    "author": "Jeff Kinney",
+    "category": "Children",
+    "isbn": "9780810993136",
+    "publishedYear": 2007,
+    "totalCopies": 8,
+    "description": "Greg Heffley chronicles the trials of middle school in his illustrated journal.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780810993136-M.jpg?default=false"
+  },
+  {
+    "title": "Wonder",
+    "author": "R. J. Palacio",
+    "category": "Children",
+    "isbn": "9780375869020",
+    "publishedYear": 2012,
+    "totalCopies": 7,
+    "description": "A boy with facial differences starts mainstream school for the first time.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780375869020-M.jpg?default=false"
+  },
+  {
+    "title": "Holes",
+    "author": "Louis Sachar",
+    "category": "Children",
+    "isbn": "9780440414803",
+    "publishedYear": 1998,
+    "totalCopies": 3,
+    "description": "Stanley Yelnats is sent to dig holes at a juvenile camp and uncovers a long-buried secret.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780440414803-M.jpg?default=false"
+  },
+  {
+    "title": "The Story of Art",
+    "author": "E. H. Gombrich",
+    "category": "Arts",
+    "isbn": "9780714847030",
+    "publishedYear": 1950,
+    "totalCopies": 7,
+    "description": "A widely read survey of art history from cave paintings to the modern era.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780714847030-M.jpg?default=false"
+  },
+  {
+    "title": "Ways of Seeing",
+    "author": "John Berger",
+    "category": "Arts",
+    "isbn": "9780140135152",
+    "publishedYear": 1972,
+    "totalCopies": 4,
+    "description": "Essays that change how we look at paintings, advertising and the images around us.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780140135152-M.jpg?default=false"
+  },
+  {
+    "title": "Steal Like an Artist",
+    "author": "Austin Kleon",
+    "category": "Arts",
+    "isbn": "9780761169253",
+    "publishedYear": 2012,
+    "totalCopies": 8,
+    "description": "Ten practical principles for creative work in a world where nothing is entirely original.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780761169253-M.jpg?default=false"
+  },
+  {
+    "title": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "category": "Arts",
+    "isbn": "9780465050659",
+    "publishedYear": 1988,
+    "totalCopies": 6,
+    "description": "Why well-designed objects are easy to use and how designers can make them so.",
+    "coverImage": "https://covers.openlibrary.org/b/isbn/9780465050659-M.jpg?default=false"
+  }
+]
